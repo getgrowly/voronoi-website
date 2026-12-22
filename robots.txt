@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://voronoi.getgrowly.co/sitemap.xml
